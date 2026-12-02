@@ -1,2 +1,4 @@
-# multiplication
-This Python program takes two numbers as input, multiplies them using the multiplication operator, and displays the product as output.
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+result = a * b
+print("Multiplication =", result)
